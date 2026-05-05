@@ -1,0 +1,8 @@
+experiment_type,input_name,batch_size,text_length_chars,token_count,latency_ms,latency_per_input_ms,predicted_label,confidence
+single_input,short,1,19,7,19.27,19.27,POSITIVE,0.9999
+single_input,medium,1,96,25,31.17,31.17,POSITIVE,0.9995
+single_input,long,1,257,56,34.85,34.85,NEGATIVE,0.9938
+batch,batch_item_1,4,35,10,42.99,10.75,POSITIVE,0.9997
+batch,batch_item_2,4,44,11,42.99,10.75,NEGATIVE,0.9997
+batch,batch_item_3,4,45,12,42.99,10.75,POSITIVE,0.9991
+batch,batch_item_4,4,44,9,42.99,10.75,NEGATIVE,0.9997
